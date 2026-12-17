@@ -1,1 +1,1 @@
-supervisely==6.74.28
+supervisely==6.74.68
